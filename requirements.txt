@@ -1,0 +1,14 @@
+# Core
+flask>=3.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+twilio>=9.0.0
+
+# AI providers (install the one you use)
+groq>=0.9.0           # pip install groq
+# ollama>=0.2.0       # pip install ollama  (also needs Ollama server running)
+# openai>=1.0.0       # pip install openai
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
