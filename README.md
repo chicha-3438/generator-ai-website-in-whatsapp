@@ -268,12 +268,3 @@ Want changes? Just tell me!
 
 ---
 
-## 📄 License
-
-MIT — built for ElevateBox internship screening.
-
----
-
-**Questions?** Email: hr@elevatebox.in
-
-**Built with ❤️ — ElevateBox, Hyderabad**
